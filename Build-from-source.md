@@ -31,7 +31,7 @@ After the Generate option is available in CMake, select it to generate project f
 
 # Building the pre-processing utility #
 
-A pre-processing utility is used in PreparingData for use in Multi-field explorer.
+A pre-processing utility is used in [[Preparing data]] for use in Multi-field explorer.
 
 When building this utility, the instructions above largely apply, with the following extra notes:
 
