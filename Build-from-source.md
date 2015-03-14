@@ -35,7 +35,7 @@ A pre-processing utility is used in PreparingData for use in Multi-field explore
 
 When building this utility, the instructions above largely apply, with the following extra notes:
 
-  * The source code for the utility can be found in the separate [pre repository](http://code.google.com/p/multifieldexplorer/source/checkout?repo=pre).
+  * The source code for the utility can be found in the "Preprocess" directory.
   * The pre-processing utility uses the [IT++ library](http://itpp.sourceforge.net/). This should be downloaded and installed for your platform.
   * CMake may require several additional variables to be set in order to find IT++ and its dependencies:
 
